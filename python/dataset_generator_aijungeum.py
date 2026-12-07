@@ -1,3 +1,11 @@
+# /// script
+# requires-python = ">=3.11"
+# dependencies = [
+#     "numpy>=1.26.4",
+#     "pillow>=10.4.0",
+#     "torch>=2.2.2",
+# ]
+# ///
 import os
 import random
 import numpy as np
@@ -8,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 # ==============================================================================
 # load font 
 # ==============================================================================
-FONT_PATH = "AiJungEum_0.1.a.ttc"  # font: AI정음 .ttc 
+FONT_PATH = "AiJungEum_0.1.a2.ttc"  # font: AI정음 .ttc 
 IMG_SIZE = 48                      # 48x48 px
 FONT_SIZE = 38                     # 48x48 캔버스에 맞춘 폰트 크기
 OUTPUT_PT_PATH = "aijungeum_48x48_dataset.pt"

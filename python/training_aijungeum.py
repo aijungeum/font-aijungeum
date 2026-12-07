@@ -1,3 +1,11 @@
+# /// script
+# requires-python = ">=3.11"
+# dependencies = [
+#     "numpy>=1.26.4",
+#     "pillow>=10.4.0",
+#     "torch>=2.2.2",
+# ]
+# ///
 import os
 import torch
 import torch.nn as nn
